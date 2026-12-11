@@ -56,7 +56,7 @@ faille. En cas de spam, Web3Forms permet d'activer un captcha depuis leur tablea
 ## Images
 
 Les images affichées sont en **WebP** (format supporté par tous les navigateurs depuis 2020), pré-recadrées
-au format exact de leur emplacement, pour un total d'environ 330 Ko au lieu de 1,3 Mo en JPEG.
+au format exact de leur emplacement (environ 30 à 100 Ko par photo de service).
 
 `img/mercedes-classe-v.jpg` est conservé **uniquement** comme image de partage sur les réseaux sociaux
 (`og:image` / `twitter:image` / données structurées) : Facebook, LinkedIn et WhatsApp gèrent mal le WebP.
@@ -74,7 +74,8 @@ convert votre-photo.jpg -resize 900x675^ -gravity center -extent 900x675 \
   -strip -quality 75 img/flotte-vehicules.webp
 
 # Fond de la section Accueil (pleine largeur, très assombri par un dégradé)
-convert votre-photo.jpg -resize 1600x1067 -strip -quality 45 img/mercedes-classe-v.webp
+convert votre-photo.jpg -resize 1600x900^ -gravity center -extent 1600x900 \
+  -strip -quality 60 img/background.webp
 ```
 
 Gardez les mêmes noms de fichiers : le HTML n'a alors rien à changer. Si vous changez les proportions

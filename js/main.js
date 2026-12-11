@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
     navToggle.addEventListener('click', function () {
       var isOpen = mainNav.classList.toggle('open');
       navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', isOpen ? 'Fermer le menu' : 'Ouvrir le menu');
     });
 
     // Ferme le menu quand on clique sur un lien (mobile)
@@ -33,6 +34,7 @@ document.addEventListener('DOMContentLoaded', function () {
       link.addEventListener('click', function () {
         mainNav.classList.remove('open');
         navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Ouvrir le menu');
       });
     });
   }
