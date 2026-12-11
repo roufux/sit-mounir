@@ -9,6 +9,7 @@
   --dark-3: #1f1f22;
   --gold: #c9a24b;
   --gold-light: #e4c988;
+  --whatsapp: #25D366;
   --gold-dark: #8a6a1f;      /* or lisible sur fond clair (4,6:1) */
   --white: #f5f3ee;
   --gray: #a9a6a0;           /* réservé aux fonds sombres */
@@ -90,7 +91,7 @@ img, svg { display: block; max-width: 100%; }
 .btn-call .icon { width: 15px; height: 15px; fill: currentColor; }
 
 .btn-whatsapp {
-  background: #25D366;
+  background: var(--whatsapp);
   border-color: black;
   color: var(--dark-2);
   width: 40px;
@@ -101,6 +102,14 @@ img, svg { display: block; max-width: 100%; }
 }
 .btn-whatsapp:hover { background: var(--gold); color: var(--dark); }
 .btn-whatsapp .icon { width: 17px; height: 17px; fill: currentColor; }
+
+/* Bouton WhatsApp avec texte (section Accueil) */
+.btn-whatsapp-full {
+  background: var(--whatsapp);
+  border-color: var(--whatsapp);
+  color: var(--dark-2);
+}
+.btn-whatsapp-full:hover { background: #1ebe5a; border-color: #1ebe5a; }
 
 /* ---- Header ---- */
 .site-header {
